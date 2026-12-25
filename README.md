@@ -8,7 +8,7 @@
   <em>Full-stack developer building polished web experiences and practical AI/ML tools.</em>
 </p>
 <p align="center">
-  📍 Jabalpur, MP, India &nbsp;|&nbsp; 🌐 <a href="https://sameersahu.vercel.app/">View My Portfolio</a>
+  📍 Jabalpur, MP, India &nbsp;|&nbsp; 🌐 <a href="https://sameersahuu.vercel.app/">View My Portfolio</a>
   <p align="center">
 <br/>
 <img src="https://komarev.com/ghpvc/?username=sameer-sahu25&style=for-the-badge&color=00b4d8&label=PROFILE+VIEWS" />
